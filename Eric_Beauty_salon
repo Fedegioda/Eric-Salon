@@ -1,0 +1,200 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Eric Beauty Salon</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+
+<style>
+*{margin:0;padding:0;box-sizing:border-box;font-family:'Poppins',sans-serif;}
+
+body{background:#0f0f0f;color:#fff;}
+
+/* HERO */
+header{
+height:100vh;
+display:flex;
+flex-direction:column;
+justify-content:center;
+align-items:center;
+text-align:center;
+padding:20px;
+background:linear-gradient(rgba(0,0,0,.7),rgba(0,0,0,.9)),
+url('https://images.unsplash.com/photo-1522335789203-aabd1fc54bc9') center/cover;
+}
+
+header h1{font-size:52px;}
+header p{margin:15px 0;color:#ddd;font-size:20px;}
+
+.btn{
+background:#ff2e63;
+padding:16px 32px;
+border-radius:40px;
+text-decoration:none;
+color:#fff;
+font-weight:600;
+display:inline-block;
+transition:.3s;
+}
+.btn:hover{background:#ff4d6d;transform:scale(1.05);}
+
+.urgencia{margin-top:10px;color:#bbb;font-size:14px;}
+
+/* SECTIONS */
+section{padding:80px 20px;max-width:1100px;margin:auto;}
+h2{text-align:center;margin-bottom:50px;font-size:34px;}
+
+.grid{display:grid;gap:25px;}
+.services{grid-template-columns:repeat(auto-fit,minmax(250px,1fr));}
+
+.card{
+background:#1c1c1c;
+padding:25px;
+border-radius:20px;
+transition:.3s;
+}
+.card:hover{transform:translateY(-6px);}
+
+/* GALLERY */
+.gallery{grid-template-columns:repeat(auto-fit,minmax(250px,1fr));}
+.gallery img{width:100%;border-radius:15px;}
+
+/* REVIEWS */
+.reviews{grid-template-columns:repeat(auto-fit,minmax(300px,1fr));}
+.review{
+background:#1a1a1a;
+padding:20px;
+border-left:4px solid #ff2e63;
+border-radius:10px;
+}
+
+/* HORARIOS */
+.horarios{
+background:#1c1c1c;
+padding:30px;
+border-radius:20px;
+max-width:500px;
+margin:auto;
+}
+.horarios p{margin:8px 0;color:#ddd;}
+
+/* MAP */
+.map{
+width:100%;
+height:350px;
+border:none;
+border-radius:20px;
+margin-top:20px;
+}
+
+/* FOOTER */
+footer{text-align:center;padding:40px;background:#000;}
+
+/* WHATSAPP */
+.whatsapp{
+position:fixed;
+bottom:20px;
+right:20px;
+background:#25d366;
+padding:16px;
+border-radius:50%;
+color:#fff;
+font-size:24px;
+text-decoration:none;
+}
+
+/* ANIMACIONES */
+.fade{opacity:0;transform:translateY(20px);transition:.8s;}
+.fade.visible{opacity:1;transform:translateY(0);}
+</style>
+</head>
+
+<body>
+
+<header>
+<h1>Salí del salón sintiéndote increíble</h1>
+<p>Corte, color y uñas con atención personalizada</p>
+
+<a href="https://wa.me/549XXXXXXXXX?text=Hola%20quiero%20reservar%20un%20turno" class="btn">
+Reservar turno ahora
+</a>
+
+<div class="urgencia">📅 Turnos limitados por día</div>
+</header>
+
+<section class="fade">
+<h2>Servicios</h2>
+<div class="grid services">
+<div class="card"><h3>💇‍♀️ Peluquería</h3><p>Corte, color y tratamientos.</p></div>
+<div class="card"><h3>💅 Manicuría</h3><p>Semipermanente, kapping, uñas.</p></div>
+<div class="card"><h3>✨ Belleza</h3><p>Servicios integrales.</p></div>
+</div>
+</section>
+
+<section class="fade">
+<h2>Trabajos reales</h2>
+<div class="grid gallery">
+<!-- REEMPLAZAR ESTAS IMÁGENES POR LAS REALES DEL LOCAL -->
+<img src="https://images.unsplash.com/photo-1588776814546-1ffcf47267a5">
+<img src="https://images.unsplash.com/photo-1604654894610-df63bc536371">
+<img src="https://images.unsplash.com/photo-1521590832167-7bcbfaa6381f">
+</div>
+</section>
+
+<section class="fade">
+<h2>Reseñas reales</h2>
+<div class="grid reviews">
+<div class="review">⭐⭐⭐⭐⭐ "Me salvaron, me habían hecho un desastre y me dejaron impecable."</div>
+<div class="review">⭐⭐⭐⭐⭐ "Excelente trato y precios accesibles."</div>
+<div class="review">⭐⭐⭐⭐⭐ "Las mejores uñas que tuve."</div>
+<div class="review">⭐⭐⭐⭐⭐ "Siempre vuelvo, súper recomendable."</div>
+</div>
+</section>
+
+<section class="fade">
+<h2>Horario de atención</h2>
+<div class="horarios">
+<p><b>Lunes:</b> Cerrado</p>
+<p><b>Martes a Sábado:</b> 10:00 – 20:00</p>
+<p><b>Domingo:</b> Cerrado</p>
+</div>
+</section>
+
+<section class="fade">
+<h2>Ubicación</h2>
+
+<iframe class="map"
+src="https://www.google.com/maps?q=Eric+Beauty+Salon+Buenos+Aires&output=embed">
+</iframe>
+
+<div style="text-align:center;margin-top:20px;">
+<a href="https://www.google.com/maps/place/Eric+Beauty+Salon" class="btn">
+Cómo llegar
+</a>
+</div>
+
+</section>
+
+<footer>
+<p>📍 Eric Beauty Salon - Buenos Aires</p>
+<p>© 2026</p>
+</footer>
+
+<a href="https://wa.me/549XXXXXXXXX?text=Hola%20quiero%20reservar%20un%20turno" class="whatsapp">💬</a>
+
+<script>
+const fades=document.querySelectorAll('.fade');
+window.addEventListener('scroll',()=>{
+fades.forEach(el=>{
+const top=el.getBoundingClientRect().top;
+if(top<window.innerHeight-50){
+el.classList.add('visible');
+}
+});
+});
+</script>
+
+</body>
+</html>
